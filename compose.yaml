@@ -1,0 +1,10 @@
+services:
+  mock:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - "${LLM_MOCK_CONFIG:-./llm_mock_server/default.json}:/app/config.json:ro"
+    environment:
+      LLM_MOCK_CONFIG: /app/config.json
+      LLM_MOCK_DEFAULT_SCENARIO:
