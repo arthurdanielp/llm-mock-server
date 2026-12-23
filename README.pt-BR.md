@@ -1,6 +1,11 @@
 # LLM Mock Server
 
-[English](README.md) · [Docker Hub](https://hub.docker.com/r/arthurdanielp/llm-mock-server) · [MIT](LICENSE)
+[![GitHub Actions](https://github.com/arthurdanielp/llm-mock-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arthurdanielp/llm-mock-server/actions/workflows/ci.yml)
+[![Downloads no Docker Hub](https://img.shields.io/docker/pulls/arthurdanielp/llm-mock-server?logo=docker&label=Docker%20Hub)](https://hub.docker.com/r/arthurdanielp/llm-mock-server)
+[![Licença MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Última release](https://img.shields.io/github/v/release/arthurdanielp/llm-mock-server)](https://github.com/arthurdanielp/llm-mock-server/releases/latest)
+
+[English](README.md)
 
 Teste um cliente de chat localmente sem baixar modelos, criar uma conta em um provedor ou pagar por tokens. Você pode repetir uma resposta, recebê-la em partes ou provocar uma falha enquanto outra requisição é atendida normalmente. O servidor não encaminha prompts a provedores de IA.
 

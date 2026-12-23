@@ -1,6 +1,11 @@
 # LLM Mock Server
 
-[Português](README.pt-BR.md) · [Docker Hub](https://hub.docker.com/r/arthurdanielp/llm-mock-server) · [MIT](LICENSE)
+[![GitHub Actions](https://github.com/arthurdanielp/llm-mock-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/arthurdanielp/llm-mock-server/actions/workflows/ci.yml)
+[![Docker Hub pulls](https://img.shields.io/docker/pulls/arthurdanielp/llm-mock-server?logo=docker&label=Docker%20Hub)](https://hub.docker.com/r/arthurdanielp/llm-mock-server)
+[![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/arthurdanielp/llm-mock-server)](https://github.com/arthurdanielp/llm-mock-server/releases/latest)
+
+[Português](README.pt-BR.md)
 
 Test a chat client locally without a model, provider account or token charges. Return the same text on every run, stream it in chunks, or make one request fail while another succeeds. The server never forwards prompts to an AI provider.
 
