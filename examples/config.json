@@ -1,0 +1,10 @@
+{
+  "models": ["mock-chat"],
+  "default_scenario": "success",
+  "scenarios": {
+    "success": {"content": "All systems ready."},
+    "stream": {"content": "One\ntwo\nthree!", "chunk_size": 3, "chunk_delay_ms": 50},
+    "timeout": {"content": "Too late.", "delay_ms": 5000},
+    "offline": {"status": 503, "message": "Maintenance.", "delay_ms": 100}
+  }
+}

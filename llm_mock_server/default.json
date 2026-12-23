@@ -1,0 +1,15 @@
+{
+  "models": ["mock-chat", "mock-small"],
+  "default_scenario": "success",
+  "scenarios": {
+    "success": {"content": "Hello from LLM Mock Server!"},
+    "slow": {"content": "Slow response.", "delay_ms": 1500},
+    "timeout": {"content": "Delayed response.", "delay_ms": 10000},
+    "stream": {"content": "A simulated streaming response.", "chunk_size": 5, "chunk_delay_ms": 80},
+    "bad_request": {"status": 400, "message": "Invalid request."},
+    "unauthorized": {"status": 401, "message": "Authentication failed."},
+    "rate_limit": {"status": 429, "message": "Rate limit exceeded."},
+    "server_error": {"status": 500, "message": "Internal server error."},
+    "unavailable": {"status": 503, "message": "Provider unavailable."}
+  }
+}
